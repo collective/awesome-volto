@@ -62,7 +62,6 @@ Various add-ons that can't fit in a specific category, in mostly random order:
 - [volto-block-data-figure](https://github.com/eea/volto-block-data-figure) - (EEA) Volto add-on for Daviz specific SVG charts.
 - [volto-datablocks](https://github.com/eea/volto-datablocks) - (EEA) Provides primitives for data connectivity to volto-plotlycharts and other blocks
 - [volto-corsproxy](https://github.com/eea/volto-corsproxy) - A CORS-proxy integrated with Volto, enables access to third-party API servers.
-- [volto-block-toc](https://github.com/eea/volto-block-toc) - An extensible TOC block alternative to Volto's Table of Contents block.
 - [volto-matomo](https://github.com/eea/volto-matomo) - Basic Matomo Tracker integration for Volto
 - [volto-form-block](https://github.com/collective/volto-form-block) Volto customizable form block
 - [volto-subsites](https://github.com/collective/volto-subsites)
@@ -106,8 +105,23 @@ Various add-ons that can't fit in a specific category, in mostly random order:
 - [@codesyntax/volto-maplibre-block](https://github.com/codesyntax/volto-maplibre-block) - A Volto block and component to render maps based on [maplibre-gl-js](https://maplibre.org/maplibre-gl-js/docs/)
 - [@codesyntax/volto-countup-block](https://github.com/codesyntax/volto-countup-block) - A Volto block to show a going-up counter
 - [volto-videohero-block](https://github.com/rnunez80/volto-videohero-block) - a hero section with a video background, and optional preheader, title, description, call-to-actions and more.
-- [volto-chatbot](https://github.com/eea/volto-chatbot) - Volto Chatbot allows the integration of an AI-powered chatbot into your Volto project with [Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx) AI Assistant connected to your company's docs, apps, and people.
 - [volto-page-displayer](https://github.com/Kreablo/volto-page-displayer) - A Volto block used for displaying other Volto pages. Features loop detection and a Listing variation.
+- [volto-searchlib](https://github.com/eea/volto-searchlib) - Semantic search block backed by Elasticsearch, with search input, results and statistics views.
+- [volto-globalsearch](https://github.com/eea/volto-globalsearch) - Search block over Elasticsearch with natural language query support.
+- [volto-datahub](https://github.com/eea/volto-datahub) - Search block over a DataHub Elasticsearch index.
+- [volto-eea-chatbot](https://github.com/eea/volto-eea-chatbot) - AI chatbot block backed by [Onyx](https://github.com/onyx-dot-app/onyx), with configurable assistant and catalogue.
+- [volto-citation](https://github.com/eea/volto-citation) - Block that shows how to cite the page, as HTML, plain text, RIS and BibTeX.
+- [volto-block-data-table](https://github.com/eea/volto-block-data-table) - Block that renders an HTML table from a connected data source, with pagination and table styles.
+- [volto-embed-content](https://github.com/eea/volto-embed-content) - Block that embeds content from another page of the site.
+- [volto-embed-static-content](https://github.com/eea/volto-embed-static-content) - Block that embeds static figures and HTML content.
+- [volto-nextcloud-video-block](https://github.com/eea/volto-nextcloud-video-block) - Block that plays videos hosted on Nextcloud, restricted to whitelisted domains.
+- [volto-redirector](https://github.com/eea/volto-redirector) - Control panel for managing redirects, with a `410` error view and `@redirects` endpoints.
+- [volto-eea-versions](https://github.com/eea/volto-eea-versions) - Control panel listing the versions of the deployed site packages.
+- [volto-editing-progress](https://github.com/eea/volto-editing-progress) - Editing progress bar for documents.
+- [volto-workflow-progress](https://github.com/eea/volto-workflow-progress) - Shows workflow steps for content editors.
+- [volto-toolbar-actions](https://github.com/eea/volto-toolbar-actions) - Adds extra toolbar actions for site administrators.
+- [volto-resize-helper](https://github.com/eea/volto-resize-helper) - Exposes the window and screen state in the Redux store.
+- [volto-redmine-helpdesk](https://github.com/eea/volto-redmine-helpdesk) - Block that connects a page to a Redmine helpdesk.
 
 
 
@@ -124,7 +138,7 @@ Enhance the basic text editing experience
 - [volto-slate-metadata-mentions](https://github.com/eea/volto-slate-metadata-mentions) - Plugin for the rich text editor to embed dynamic text that renders Plone metadata fields
 - [volto-slate-zotero](https://github.com/eea/volto-slate-zotero) - Plugin for the rich text editor to connect footnotes to Zotero and OpenAire references
 - [volto-slate-dataentity](https://github.com/eea/volto-slate-dataentity) - Connect text entities in the rich text editor to volto-datablocks connected data
-- [volto-workflow-progress](https://github.com/eea/volto-workflow-progress) - Shows workflow steps for content editors.
+- [volto-slate-label](https://github.com/eea/volto-slate-label) - Label style and tooltips for volto-slate text.
 
 ### Layout add-ons
 
@@ -145,6 +159,15 @@ Enhancements to the way blocks can be used, to create custom layouts
 - [volto-statistic-block](https://github.com/eea/volto-statistic-block) - A Statistic Text for Volto blocks
 - [volto-featured-block](https://github.com/codesyntax/volto-featured-block): Volto block to create pages with arbitrary content based on a simple schema (title + text + image), with variation support, and  not based on existing content of the site (in contraposition to teaser blocks being based on existing content of the site)
 
+- [volto-block-toc](https://github.com/eea/volto-block-toc) - An extensible TOC block alternative to Volto's Table of Contents block.
+- [volto-hero-block](https://github.com/eea/volto-hero-block) - Hero block with background, title and configurable settings.
+- [volto-call-to-action-block](https://github.com/eea/volto-call-to-action-block) - Call to action block with icon, alignment and internal or external link.
+- [volto-quote-block](https://github.com/eea/volto-quote-block) - Quote block with quote and testimonial variations.
+- [volto-tags-block](https://github.com/eea/volto-tags-block) - Block that lists the tags of the page as links or as text.
+- [volto-timeline-block](https://github.com/eea/volto-timeline-block) - Timeline block with dated items.
+- [volto-block-image-cards](https://github.com/eea/volto-block-image-cards) - Image cards block with grid, round tile and carousel variations.
+- [volto-description-block](https://github.com/eea/volto-description-block) - Block that edits the page description metadata field, stripping the HTML.
+
 ### Widgets
 
 Input components, to be reused in the form library
@@ -153,23 +176,22 @@ Input components, to be reused in the form library
 - [volto-object-widget](https://github.com/eea/volto-object-widget) - Widget for generic JS objects
 - [volto-widget-geolocation](https://github.com/eea/volto-widget-geolocation) - Geolocation with [GeoNames](https://www.geonames.org/) integration.
 - [volto-widget-temporal-coverage](https://github.com/eea/volto-widget-temporal-coverage) - Volto widget: Temporal coverage.
-- [volto-widgets-view](https://github.com/eea/volto-widgets-view) - Provides the "view" counterpart for the "edit" widgets in Volto
 - [volto-multilingual-widget](https://github.com/collective/volto-multilingual-widget) - Enabled multi-language editing of data, used internally by the cookie consent add-on
 - [volto-widget-toggle](https://github.com/eea/volto-widget-toggle/) - Replace checkbox widgets with a visually nicer toggle widget
 - [volto-blocks-widget](https://github.com/collective/volto-blocks-widget) - Volto add-on to use blocks inside fields
-- [volto-react-table-widget](https://github.com/eea/volto-react-table-widget) - Widget to replace Volto's ObjectListWidget to edit data-grid like widgets in a more performant way with a table based on [react-table](https://tanstack.com/table/v8)
 - [volto-image-crop-widget](https://github.com/mbarde/volto-image-crop-widget) - Extends built-in FileWidget to be able to crop images in-place
 - [volto-data-grid-widget](https://github.com/collective/volto-data-grid-widget) - A field to edit lists of data in a data-grid like fashion. Please note that Volto ships already with a widget for "lists of data", the ObjectListWidget, which uses an accordion for the list.
 - [volto-icon-selector-widget](https://github.com/affinitic/volto-icon-selector-widget) - A widget to search and select an icon from a list, by default it use awesome font icon implementation in semantic ui, but it can be customized.
 - [volto-widget-theme-picker](https://github.com/eea/volto-widget-theme-picker) - A theme color picker for themes in Volto blocks
 - [volto-doublerange-facet](https://github.com/eea/volto-doublerange-facet) - Adds a double range facet filter to the Volto Search block
+- [volto-widget-dataprovenance](https://github.com/eea/volto-widget-dataprovenance) - Widget to edit the data provenance of a visualization.
 - [@plone-collective/volto-image-editor](https://github.com/collective/volto-image-editor) - An image editor based on React Advanced Image Cropper, with support for cropping, rotation, flip, and image adjustments (saturation, brightness, contrast, hue)
 
 ### Themes
 
 - [volto-eea-website-theme](https://github.com/eea/volto-eea-website-theme) - Volto Theme for [European Environment Agency web sites](https://www.eea.europa.eu/en)
-- [volto-forests-theme](https://github.com/eea/volto-forests-theme) - Volto theme for "Forest Information System For Europe"
-- [volto-energy-theme](https://github.com/eea/volto-energy-theme) - Volto theme for "Climate and energy in the EU"
+- [volto-eea-design-system](https://github.com/eea/volto-eea-design-system) - EEA Design System styles and components for Volto.
+- [volto-design-tokens](https://github.com/eea/volto-design-tokens) - Design tokens (colors, fonts, borders, shadows) for Volto themes.
 - [volto-quanta](https://github.com/plone/volto-quanta) - A new theme for Volto, right now only styles a few form controls
 - [volto-theme-plone-regional](https://github.com/kitconcept/volto-theme-plone-regional) - Volto Theme for Plone regional sites (i.e. plone.de, plone.org.br)
 - [volto-educal-theme](https://github.com/collective/volto-educal-theme) - Volto theme for Educational websites
@@ -203,6 +225,10 @@ Input components, to be reused in the form library
 - [eea.api.controlpanel](https://github.com/eea/eea.api.controlpanel) - Backend add-on to be used with `volto-controlpanel`
 - [eea.api.layout](https://github.com/eea/eea.api.layout) - DX fixed blocks layout behavior with auto-sync support
 - [eea.schema.slate](https://github.com/eea/eea.schema.slate) - DX TTW Slate JSONField to be used with DX Content-Types metadata and `volto-slate`
+- [eea.banner](https://github.com/eea/eea.banner) - Plone backend support for `volto-banner`.
+- [eea.api.dataconnector](https://github.com/eea/eea.api.dataconnector) - REST API dataconnector used by `volto-datablocks`.
+- [eea.api.versions](https://github.com/eea/eea.api.versions) - Plone backend support for `volto-eea-versions`.
+- [eea.api.redirector](https://github.com/eea/eea.api.redirector) - Plone backend support for `volto-redirector`.
 - [volto-plone-reloader](https://github.com/instification/volto-plone-reloader) (volto add-on) - Use [plone.reload](https://github.com/plone/plone.reload)'s `/@@reload` feature through a volto frontend
 
 
@@ -264,7 +290,7 @@ To ensure your website gets the greatest exposure, add it both to Awesome Volto 
 - [Helmholtz-Institut Erlangen-Nürnberg für Erneuerbare Energien (HI-ERN)](https://www.hi-ern.de/de) (Website for HI ERN, a research institution for renewable energies, developed by [kitconcept GmbH](https://kitconcept.com/en), 2022)
 - [Humboldt Labor](https://www.humboldtforum.org/de/programm/dauerangebot/ausstellung/nach-der-natur-14144/) (The Humboldt Lab is a website where the Humboldt University Berlin presents its latest research projects and findings. Developed by WLDX (a joint venture of [WAALD](https://www.waald.com/) and [CDLX](https://cdlx.de/)) and [kitconcept GmbH](https://kitconcept.com/en), 2020)
 - [ILPO](https://ilpo.jyu.fi/) (the registration portal of continuous learning at the University of Jyväskylä. Developed by University of Jyväskylä, 2022)
-- [Industrial Emissions portal for Europe](https://industry.eea.europa.eu) (Thematic website focusing on European industrial emissions, developed by [Eau de Web](https://eaudeweb.ro/), 2020)
+- [Industrial Emissions Directive](https://ied.eea.europa.eu) (Thematic website for the EU Industrial Emissions Directive)
 - [Interpretare.ro](https://www.interpretare.ro) (Romanian medical imaging interpretation service allowing patients to submit MRI, CT, and other diagnostic imaging for professional evaluation by medical specialists, 2022)
 - [iTlent - Basque Institute of Talent in VET](https://www.itlent.eus/en) (developed by [CodeSyntax](https://www.codesyntax.com/en), 2024)
 - [Lanku](https://www.lanku.eus) (Website for Lanku Kultur Zerbitzuak, a company offering cultural services and improvised Basque verse singing sessions across the Basque Country, developed by [CodeSyntax](https://www.codesyntax.com/en), 2023)
@@ -298,17 +324,17 @@ To ensure your website gets the greatest exposure, add it both to Awesome Volto 
 - [2024.ploneconf.org](https://github.com/plone/2024.ploneconf.org) - Volto project for [Plone Conference 2024 site](https://2024.ploneconf.org/en)
 - [2025.ploneconf.org](https://github.com/plone/2025.ploneconf.org) - Volto project for [Plone Conference 2025 site](https://2025.ploneconf.org)
 - [Biodiversity Information System for Europe](https://github.com/eea/bise-frontend) - Volto project for [Biodiversity Information System for Europe website](https://biodiversity.europa.eu)
+- [Copernicus In-Situ](https://github.com/eea/insitu-frontend) - Volto project for [Copernicus In-Situ website](https://insitu.copernicus.eu)
+- [Copernicus Land Monitoring Service](https://github.com/eea/clms-frontend) - Volto project for [Copernicus Land Monitoring Service website](https://land.copernicus.eu/en)
 - [design-volto-theme](https://github.com/RedTurtle/design-volto-theme) Volto theme for Italian Public Administration
 - [EEA Main Website frontend](https://github.com/eea/eea-website-frontend) - Plone 6 Volto frontend for [European Environment Agency](https://www.eea.europa.eu/en)
-- [European Industrial Emissions Portal](https://github.com/eea/industry-frontend ) - Volto project for [European Industrial Emissions Portal website](https://industry.eea.europa.eu)
 - [Forest Information System for Europe](https://github.com/eea/fise-frontend) - Volto project for [Forest Information System for Europe website](https://forest.eea.europa.eu)
 - [Freshwater Information System for Europe](https://github.com/eea/freshwater-frontend) - Volto project for [Freshwater Information System for Europe website](https://water.europa.eu/freshwater)
+- [Industrial Emissions Directive](https://github.com/eea/ied-frontend) - Volto project for [Industrial Emissions Directive website](https://ied.eea.europa.eu)
 - [nsw-design-system-plone6-kit](https://github.com/pretagov/nsw-design-system-plone6-kit) - NSW Design System Plone 6 Kit Volto project for [NSW.gov.au sites](https://digitalnsw.pretagov.com.au/)
 - [plone.org.br](https://github.com/plonegovbr/plone.org.br) - Volto project for the [Brazilian Plone Community](https://plone.org.br)
-- [volto-bise](https://github.com/eea/volto-bise) - A Volto project packaged as an add-on. It provides Theming using a razzle.extend.js provided alias.
-- [volto-eea-design-system](https://github.com/eea/volto-eea-design-system) - EEA Design System Plone 6 Kit Volto project for [European Environment Agency web sites](https://eea.github.io/volto-eea-design-system/)
-- [volto-eea-kitkat](https://github.com/eea/volto-eea-kitkat) - A known good set of Volto add-ons to be used within all EEA projects and beyond, made for [European Environment Agency](https://www.eea.europa.eu/en)
 - [volto-zeeuwsmuseum-theme](https://github.com/intk/volto-zeeuwsmuseum-theme) - Volto project for the [Zeeuws Museum](https://www.zeeuwsmuseum.nl/en) made for [INTK](https://www.intk.com/en).
+- [WISE-Marine](https://github.com/eea/marine-frontend) - Volto project for [WISE-Marine website](https://water.europa.eu/marine)
 
 ## Companies
 
