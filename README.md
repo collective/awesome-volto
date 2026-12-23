@@ -122,6 +122,7 @@ Various add-ons that can't fit in a specific category, in mostly random order:
 - [volto-toolbar-actions](https://github.com/eea/volto-toolbar-actions) - Adds extra toolbar actions for site administrators.
 - [volto-resize-helper](https://github.com/eea/volto-resize-helper) - Exposes the window and screen state in the Redux store.
 - [volto-redmine-helpdesk](https://github.com/eea/volto-redmine-helpdesk) - Block that connects a page to a Redmine helpdesk.
+- [volto-plandalf](https://github.com/plandalf/volto-plandalf) - Blocks for a buy button, a checkout in the page and a deadline timer, connected to Plandalf.
 
 
 
