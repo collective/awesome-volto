@@ -126,7 +126,6 @@ Various add-ons that can't fit in a specific category, in mostly random order:
 - [volto-workflow-progress](https://github.com/eea/volto-workflow-progress) - Shows workflow steps for content editors.
 - [volto-yc-alt-text](https://github.com/rnunez80/volto-yc-alt-text) - Using a Custom Plone Backend endpoint `@alt_text_generator` to generate a description and title for an image, and saving the title to the alt attribute.
 - [volto-youvisit-block](https://github.com/rnunez80/volto-youvisit-block) - Volto Block for YouVisit campus tour
-- [volto.formsupport.dataexport](https://github.com/rnunez80/volto.formsupport.dataexport) - (Standalone Plone REST API add-on providing the POST @form-export-api server-side proxy endpoint for volto-form-block-data-export.)
 
 
 ### Bundles
