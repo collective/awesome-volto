@@ -157,9 +157,8 @@ Enhancements to the way blocks can be used, to create custom layouts
 - [volto-blocks-grid](https://github.com/kitconcept/volto-blocks-grid) - Unidimensional (x-axis) grids for blocks
 - [volto-call-to-action-block](https://github.com/eea/volto-call-to-action-block) - Call to action block with icon, alignment and internal or external link.
 - [volto-columns-block](https://github.com/eea/volto-columns-block) - Enables grouping Volto blocks as columns
+- [volto-deco](https://github.com/rnunez80/volto-deco) - Next-generation 2D canvas drag-and-drop & interactive multi-column row grid layout system for Plone Volto. Inspired by Plone Deco and Plone Mosaic, re-engineered for modern Volto.
 - [volto-description-block](https://github.com/eea/volto-description-block) - Block that edits the page description metadata field, stripping the HTML.
-- [volto-doco](https://github.com/rnunez80/volto-deco) - Next-generation 2D canvas drag-and-drop & interactive multi-column row grid layout system for Plone Volto.
-Inspired by Plone Deco and Plone Mosaic, re-engineered for modern Volto.
 - [volto-featured-block](https://github.com/codesyntax/volto-featured-block): Volto block to create pages with arbitrary content based on a simple schema (title + text + image), with variation support, and  not based on existing content of the site (in contraposition to teaser blocks being based on existing content of the site)
 - [volto-group-block](https://github.com/eea/volto-group-block) - Group blocks in sections and filter available blocks per content-type per section
 - [volto-hero-block](https://github.com/eea/volto-hero-block) - Hero block with background, title and configurable settings.
